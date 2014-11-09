@@ -1,6 +1,3 @@
-
-Locate "<notation>". C-c C-a C-n
-
 Coq Proof General supplies the following key-bindings:
 
     C-c C-a C-i
@@ -17,3 +14,6 @@ Coq Proof General supplies the following key-bindings:
 
     C-c C-a C-o
     Prompts for a SearchIsos argument.
+
+    C-c C-a C-n
+    Locate "<notation>". 
