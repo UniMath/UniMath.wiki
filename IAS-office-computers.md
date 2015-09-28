@@ -5,19 +5,19 @@ formalization of proofs using the Univalent Foundations of Voevodsky.
 All the files are in the subdirectory called ```usr```.  To use them:
 
 1. add the following lines to ~/.profile or ~/.bashrc:
-```
-      export PATH=/home/special/univalence/usr/bin:$PATH
-      export MANPATH=/home/special/univalence/usr/man:$MANPATH
-```
-Use 
-```
-$ echo $PATH
-```
-to check that it works: the directory ```/home/special/univalence/usr/bin``` should be among those listed by this command.
+ ```
+ export PATH=/home/special/univalence/usr/bin:$PATH
+ export MANPATH=/home/special/univalence/usr/man:$MANPATH
+ ```
+ Use 
+ ```
+ $ echo $PATH
+ ```
+ to check that it works: the directory ```/home/special/univalence/usr/bin``` should be among those listed by this command.
 
 2. add the following lines to ~/.emacs:
-```
-(setq load-path (append
-'("/home/special/univalence/usr/share/emacs/site-lisp") load-path))
+ ```
+ (setq load-path (append
+ '("/home/special/univalence/usr/share/emacs/site-lisp") load-path))
       (load "ProofGeneral/generic/proof-site")
-```
+ ```
