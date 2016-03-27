@@ -17,3 +17,6 @@ Coq Proof General supplies the following key-bindings:
 
     C-c C-a C-n
     Locate "<notation>". 
+    
+    C-x v g
+    Calls "git blame".
