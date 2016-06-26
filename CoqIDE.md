@@ -11,3 +11,6 @@ $ make BUILD_COQIDE=yes
 $ apt-get build-dep coq
 $ apt-get install liblablgtksourceview2-ocaml-dev
 ```
+
+## Unicode input in CoqIDE
+TODO
