@@ -6,5 +6,6 @@ The future:
   -- July 9–12, 2018, Oxford
 - [Formalization of Mathematics in Type Theory](http://www.dagstuhl.de/en/program/calendar/semhp/?semnr=18341) -- 
 August 19 – 24 , 2018, Dagstuhl
+- *Memorial conference for Vladimir Voevodsky* -- September 11-14, 2018, Institute for Advanced Study, Princeton
 
 The past:
