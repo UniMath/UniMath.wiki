@@ -4,4 +4,4 @@ Welcome to the UniMath wiki!
 
 * [How to use Coq and ProofGeneral](./Coq-and-ProofGeneral-cheat-sheet)
 * [Documentation of UniMath](./Documentation:-Articles-describing-UniMath)
-* [Topics of Discussion](./Topics of discussion)
+* [Topics of Discussion](./Topics-of-discussion)
