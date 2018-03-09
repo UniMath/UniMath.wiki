@@ -1,4 +1,5 @@
 The future:
+- [Workshop: Types, Homotopy Type theory, and Verification](https://www.him.uni-bonn.de/programs/future-programs/future-trimester-programs/types-sets-constructions/workshop-types-homotopy-type-theory-and-verification/) June 4-8, 2018, Bonn, Germany
 - [Workshop on Homotopy Type Theory/ Univalent Foundations (HoTT/UF) 2018](https://hott-uf.github.io/2018/) -- July 7-8, 2018, Oxford, United Kingdom
 - [9th International Conference on Interactive Theorem Proving (ITP 2018)](https://itp2018.inria.fr/) -- 
   July 9-12, 2018, Oxford
