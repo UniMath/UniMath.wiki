@@ -11,6 +11,8 @@ August 19 – 24 , 2018, Dagstuhl
 - *Memorial conference for Vladimir Voevodsky* -- September 11-14, 2018, Institute for Advanced Study, Princeton
 
 The past:
+- [School and Workshop on Univalent Mathematics](https://unimath.github.io/bham2017/) -- December 11-15, 2017, University of Birmingham, United Kingdom
 - [Workshop on Homotopy Type Theory/ Univalent Foundations (HoTT/UF) 2017](https://hott-uf.github.io/2017/) -- September 8-9, 2017, Oxford, United Kingdom.
+
 
 
