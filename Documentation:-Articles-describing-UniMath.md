@@ -5,6 +5,9 @@
 * CategoryTheory
   * [Univalent categories and the Rezk completion](http://arxiv.org/abs/1303.0584)
 * PAdics
-  * [A preliminary univalent formalization of the p-adic numbers](http://arxiv.org/abs/1302.1207)
+  * [A univalent formalization of the p-adic numbers](http://dx.doi.org/10.1017/S0960129514000541),
+     by Álvaro Pelayo, Vladimir Voevodsky, and Michael A. Warren.
+     Math. Structures Comput. Sci., 25(5):1147--1171, 2015.
+     [preprint](http://arxiv.org/abs/1302.1207)
 * SubstitutionSystems
   * [Heterogeneous substitution systems revisited](http://arxiv.org/abs/1601.04299)
