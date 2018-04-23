@@ -7,7 +7,7 @@ The future:
 - [Thirty-Third Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)](http://lics.siglog.org/lics18/) 
   -- July 9–12, 2018, Oxford
 - [Formalization of Mathematics in Type Theory](http://www.dagstuhl.de/en/program/calendar/semhp/?semnr=18341) -- August 19 – 24, 2018, Dagstuhl, Germany
-- [Vladimir Voevodsky Memorial Conference](http://www.math.ias.edu/vvmc2018) -- September 11-14, 2018, Institute for Advanced Study, Princeton
+- [Vladimir Voevodsky Memorial Conference](http://www.math.ias.edu/vvmc2018) -- September 11 - 14, 2018, Institute for Advanced Study, Princeton
 - [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc18.php) -- September 16 - 22, 2018, Fischbachau, Germany
 
 The past:
