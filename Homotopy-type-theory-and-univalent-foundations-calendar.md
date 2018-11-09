@@ -1,7 +1,8 @@
 The future:
 
-- [HoTT Conference 2019](https://homotopytypetheory.org/2018/06/07/hott-2019/) -- August 11 - 16, 2019, Carnegie Mellon University, Pittsburgh, Pennsylvania
+
 - [Summer School on Higher Topos Theory and Univalent Foundations](https://conferences.leeds.ac.uk/httuf/) -- June 24 - 28, 2019, University of Leeds, UK
+- [HoTT Conference 2019](https://homotopytypetheory.org/2018/06/07/hott-2019/) -- August 11 - 16, 2019, Carnegie Mellon University, Pittsburgh, Pennsylvania
 
 The past:
 - [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc18.php) -- September 16 - 22, 2018, Fischbachau, Germany
