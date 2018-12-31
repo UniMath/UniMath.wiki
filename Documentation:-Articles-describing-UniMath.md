@@ -10,6 +10,7 @@
      [preprint](https://arxiv.org/abs/1711.01477)
 * CategoryTheory
   * [Univalent categories and the Rezk completion](http://arxiv.org/abs/1303.0584)
+  * [Displayed Categories](https://arxiv.org/abs/1705.04296)
 * PAdics
   * [A univalent formalization of the p-adic numbers](http://dx.doi.org/10.1017/S0960129514000541),
      by Álvaro Pelayo, Vladimir Voevodsky, and Michael A. Warren.
