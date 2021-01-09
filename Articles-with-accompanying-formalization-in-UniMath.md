@@ -3,6 +3,7 @@ On this page, we collect articles that have accompanying proofs in UniMath, or b
 - Ahrens, B., Frumin, D., Maggesi, M., van der Weide, N., 2019. Bicategories in Univalent Foundations 4th International Conference on Formal Structures for Computation and Deduction (FSCD 2019), https://doi.org/10.4230/LIPIcs.FSCD.2019.5
 - Ahrens, Benedikt ; Hirschowitz, André ; Lafont, Ambroise ; Maggesi, Marco, 2018. High-Level Signatures and Initial Semantics. 27th EACSL Annual Conference on Computer Science Logic  (CSL 2018), https://doi.org/10.4230/LIPIcs.CSL.2018.4
 - Ahrens, Benedikt ; Hirschowitz, André ; Lafont, Ambroise ; Maggesi, Marco, 2019. Modular Specification of Monads Through Higher-Order Presentations, 4th International Conference on Formal Structures for Computation and Deduction (FSCD 2019), https://doi.org/10.4230/LIPIcs.FSCD.2019.6
+- Ahrens, B., Kapulkin, K., and Shulman, M. (2015). Univalent categories and the Rezk completion. Math. Struct. Comput. Sci. 25(5): 1010-1039 (2015) https://doi.org/10.1017/S0960129514000486
 - Ahrens, B. and Lumsdaine, P. L., 2019. Displayed Categories. Logical Methods in Computer Science, March 5, 2019, Volume 15, Issue 1 - https://doi.org/10.23638/LMCS-15(1:20)2019
 - Ahrens, Benedikt and Lumsdaine, Peter LeFanu and Voevodsky, Vladimir (2018). Categorical structures for type theory in univalent foundations.  Logical Methods in Computer Science, September 11, 2018, Volume 14, Issue 3 - https://doi.org/10.23638/LMCS-14(3:18)2018
 - Ahrens, Benedikt ; Matthes, Ralph, 2018. Heterogeneous Substitution Systems Revisited. Postproceedings of 21st International Conference on Types for Proofs and Programs (TYPES 2015). https://doi.org/10.4230/LIPIcs.TYPES.2015.2
@@ -10,4 +11,5 @@ On this page, we collect articles that have accompanying proofs in UniMath, or b
 - Ahrens, B. and Mörtberg, A., 2016, July. Some Wellfounded Trees in UniMath. In International Congress on Mathematical Software (pp. 9-17). Springer, Cham. https://link.springer.com/chapter/10.1007/978-3-319-42432-3_2
 - Amato, G., Maggesi, M., Parton, M. and Brogi, C.P., 2020. Universal Algebra in UniMath. arXiv preprint arXiv:2007.04840. https://arxiv.org/pdf/2007.04840
 - Bezem, M., Buchholtz, U. and Grayson, D.R., 2019. Construction of the Circle in UniMath. arXiv preprint arXiv:1910.01856. https://arxiv.org/pdf/1910.01856
+- Borthelle, P., Hirschowitz, T., and Lafont, A., 2020. A Cellular Howe Theorem. LICS 2020: 273-286, https://doi.org/10.1145/3373718.3394738
 - Rech, F., 2018. Constructing Inductive Families in UniMath. http://www.ps.uni-saarland.de/~rech/ril/slides.pdf
