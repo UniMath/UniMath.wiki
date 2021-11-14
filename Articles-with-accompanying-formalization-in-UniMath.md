@@ -11,8 +11,11 @@ On this page, we collect articles that have accompanying proofs in UniMath, or b
 1. Ahrens, B. and Mörtberg, A., 2016, July. Some Wellfounded Trees in UniMath. In International Congress on Mathematical Software (pp. 9-17). Springer, Cham. https://link.springer.com/chapter/10.1007/978-3-319-42432-3_2
 1. Amato, G., Maggesi, M., Parton, M. and Brogi, C.P., 2020. Universal Algebra in UniMath. arXiv preprint arXiv:2007.04840. https://arxiv.org/pdf/2007.04840
 1. Bezem, M., Buchholtz, U. and Grayson, D.R., 2019. Construction of the Circle in UniMath. arXiv preprint arXiv:1910.01856. https://arxiv.org/pdf/1910.01856
+1. de Boer, Menno. "A Proof and Formalization of the Initiality Conjecture of Dependent Type Theory". Master thesis, http://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Asu%3Adiva-181640
 1. Bordg, Anthony. "Univalent foundations and the unimath library." In Reflections on the Foundations of Mathematics, pp. 173-189. Springer, Cham, 2019.
 1. Borthelle, P., Hirschowitz, T., and Lafont, A., 2020. A Cellular Howe Theorem. LICS 2020: 273-286, https://doi.org/10.1145/3373718.3394738
 1. Pelayo, Á., Voevodsky, V., and Warren, M. A., 2015. A univalent formalization of the p-adic numbers. Math. Structures Comput. Sci., 25(5):1147--1171, http://dx.doi.org/10.1017/S0960129514000541
 1. Rech, F., 2018. Constructing Inductive Families in UniMath. http://www.ps.uni-saarland.de/~rech/ril/slides.pdf
 1. Voevodsky, V. (2015). An experimental library of formalized mathematics based on the univalent foundations. Math. Structures Comput. Sci., 25(5):1278--1294, 2015, http://dx.doi.org/10.1017/S0960129514000577
+1. van der Weide, Niels, and Herman Geuvers. "The construction of set-truncated higher inductive types." Electronic Notes in Theoretical Computer Science 347 (2019): 261-280.
+1. van der Weide, Niels, and Niccolò Veltri. "Constructing Higher Inductive Types as Groupoid Quotients." Logical Methods in Computer Science 17 (2021).
