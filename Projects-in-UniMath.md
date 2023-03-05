@@ -14,9 +14,6 @@ This page collects possible projects in UniMath that
 - Should, in the first instance, use (co)limits indexed by a category, not (co)limits indexed by a graph
 - Special cases would also be useful (for instance, the case of colimits of cochains), but it is unclear if this is any easier than the general result
 
-What do you think of these suggestions? @**Benedikt Ahrens** @**Ralph Matthes** 
-I wrote 3 proposals, and some of these might be suitable as a starting point for a bachelor or master thesis. However, I don't think they are too difficult for a student, and there would be a clear starting point.
-
 ## Moggi semantics
 
 Moggi semantics are a well-established way to interpret programming languages with side effects using category.
