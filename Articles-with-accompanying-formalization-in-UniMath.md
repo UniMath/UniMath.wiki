@@ -30,3 +30,5 @@ A paper can belong to more than one category, e.g. if it is mainly in cat. **L**
 1. **[G]** Voevodsky, V. (2015). An experimental library of formalized mathematics based on the univalent foundations. Math. Structures Comput. Sci., 25(5):1278-1294, 2015, https://dx.doi.org/10.1017/S0960129514000577, [pdf](https://journals.cambridge.org/article_S0960129514000577), [preprint](https://arxiv.org/abs/1401.0053)
 1. van der Weide, Niels, and Herman Geuvers. "The construction of set-truncated higher inductive types." Electronic Notes in Theoretical Computer Science 347 (2019): 261-280.
 1. van der Weide, Niels, and Niccolò Veltri. "Constructing Higher Inductive Types as Groupoid Quotients." Logical Methods in Computer Science 17 (2021).
+1. Ahrens, Benedikt, North, Paige Randall, van der Weide, Niels, "Semantics for two-dimensional type theory". LICS (2022).
+1. van der Weide, Niels, "The Formal Theory of Monads, Univalently". FSCD (2023).
