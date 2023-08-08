@@ -9,3 +9,5 @@ Summary of various attempts to introduce resizing rules to get rid of -type-in-t
 
 
 with definition of hprop as $hprop:= \sum_{X: U_k} isaprop(X): U_l$ for $k < l$ ($k\le l$ caused Coq to complain as it allows for `Type@{l} : Type@{l}`)
+
+Another approach would be to add a resizing axiom instead of resizing rules, as for example done in the [HoTT Library](https://github.com/HoTT/Coq-HoTT/blob/master/theories/PropResizing/PropResizing.v). 
