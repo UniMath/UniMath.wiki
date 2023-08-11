@@ -23,7 +23,7 @@
 * Working with `transportf`, and how to avoid it wherever possible. Lemmas like `transportf_set`, `transport_f_f`, `transpose_transportf`, `subtypePairEquality`, `idpath_transportf`, `transportf_const`.
 * Not sure. But somewhere someone needs to mention that `setproperty` can close a lot of goals.
 * Introducing and eliminating paths, maybe? Like path induction, path inversion and composition, creating and using the equality of a pair, `maponpaths`
-* Weak equivalences
+* (Weak) equivalences
 ...
 
 ## The default scheme for creating a new type and its API
