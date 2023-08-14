@@ -20,8 +20,8 @@
 ## Tutorials on the following topics
 (We can probably borrow some material from the cortona course)
 * Category theory (displayed categories), univalence, (limits?)
-* Working with `transportf`, and how to avoid it wherever possible. Lemmas like `transportf_set`, `transport_f_f`, `transpose_transportf`, `subtypePairEquality`, `idpath_transportf`, `transportf_const`.
-* Not sure. But somewhere someone needs to mention that `setproperty` can close a lot of goals.
+* Working with `transportf`, and how to avoid it wherever possible. Lemmas like `transportf_set`, `transport_f_f`, `transpose_transportf`, `subtypePairEquality`, `idpath_transportf`, `transportf_const`, `functtransportf` and the applicability of custom lemmas.
+* Not sure. But somewhere someone needs to mention that `setproperty` and `homset_property` can close a lot of goals.
 * Introducing and eliminating paths, maybe? Like path induction, path inversion and composition, creating and using the equality of a pair, `maponpaths`
 * (Weak) equivalences
 ...
