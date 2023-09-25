@@ -6,6 +6,7 @@
 * use notation wherever possible (and feasible), ...
 * Make sure that all variables (from `induction` and `intros`) are introduced by name
 * Naming of files, variables, (definitions, for example: "x_to_y" or "y_from_x"?)
+* Opacity
 
 ## Tactics and tricks
 * `exact, apply, refine, use`
@@ -88,7 +89,7 @@ Qed.
 ```
 
 ## FAQ
-* "Coq becomes extremely slow (and terms become very large) halfway through my proof" -> "Make sure that the irrelevant parts of your proofs are opaque."
+* [My proof is slow](./My-proof-is-slow)
 
 ## List of relevant reading about Univalent mathematics / HoTT / topics related to the library
 * Nlab
