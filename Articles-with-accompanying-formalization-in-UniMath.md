@@ -32,3 +32,4 @@ A paper can belong to more than one category, e.g. if it is mainly in cat. **L**
 1. van der Weide, Niels, and Niccolò Veltri. "Constructing Higher Inductive Types as Groupoid Quotients." Logical Methods in Computer Science 17 (2021).
 1. Ahrens, Benedikt, North, Paige Randall, van der Weide, Niels, "Semantics for two-dimensional type theory". LICS (2022).
 1. van der Weide, Niels, "The Formal Theory of Monads, Univalently". FSCD (2023).
+1. **[L]** Kobe Wullaert, Ralph Matthes, and Benedikt Ahrens. "Univalent Monoidal Categories". In post-proceedings of TYPES 2022, LIPIcs vol. 269, 2023. https://dx.doi.org/10.4230/LIPIcs.TYPES.2022.15.
