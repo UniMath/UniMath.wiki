@@ -1,8 +1,8 @@
 ## Make things opaque
 One of the first things to check if proofs are becoming slow, or proof terms become large, is whether the things that should be opaque, are opaque.
-Properly managing opaqueness/transparency saves at most one or two minutes per definition. For a single definition, this is not a lot, but for a large development, this is a lot. If a definition is very slow, then it is most likely related to unification.
+However, note that properly managing opaqueness/transparency saves at most one or two minutes per definition. For a single definition, this is not a lot, but for a large development, this is a lot. If a definition is very slow, then it is most likely related to unification.
 
-Another tip that can be useful sometimes: properly split definitions. For example, when you have a functor into a functor category, then it is good to make a separate definition for the action on objects. This action on objects is given by a functor, and for that one, it is good to split it as well. By having everything split up in multiple identifiers, unification becomes a bit nicer, because computation gets blo ked more. This also makes goals cleaner and more readable.
+Also, make sure to properly split your definitions. For example, when you have a functor into a functor category, then it is good to make a separate definition for the action on objects. This action on objects is given by a functor, and for that one, it is good to split it as well. By having everything split up in multiple identifiers, unification becomes a bit nicer, because computation gets blo ked more. This also makes goals cleaner and more readable.
 
 ## Try to pinpoint the origin of slowness
 Sometimes, the problem is related to slow unification or normalization. If you finished the proof, but `Qed` takes ages, we want to find out which statement is the cause of this slowness. If you have not finished your proof yet, but it becomes increasingly slow, `Qed` will probably still be very slow when you are finished. To pinpoint the cause of the slowness, add the best Coq function ever:
