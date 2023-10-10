@@ -3,6 +3,7 @@
 * Make sure that all variables (from induction and intros) are introduced by name
 * Naming of files, variables, (definitions, for example: "x_to_y" or "y_from_x"?)
 * Opacity
+(see also [UniMath/README.md](https://github.com/UniMath/UniMath/blob/master/UniMath/README.md))
 
 ## Add comments to your code
 Keep the following guideline in mind: The top part is what you expect everybody to read. Comments in the middle are harder to find, so you should expect people to read them unless if they go very deeply into the file. Use some inline comments to explain interesting or hard parts of a proof. Regarding the header, it should tell a user what they can find inside the file. Here is a template:
