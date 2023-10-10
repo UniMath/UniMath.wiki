@@ -1,12 +1,4 @@
-## Style guide
-(superset of [UniMath/README.md](https://github.com/UniMath/UniMath/blob/master/UniMath/README.md)):
-* Add comments to your code
-* avoid inductive types
-* take care of opaqueness
-* use notation wherever possible (and feasible), ...
-* Make sure that all variables (from `induction` and `intros`) are introduced by name
-* Naming of files, variables, (definitions, for example: "x_to_y" or "y_from_x"?)
-* Opacity
+* [Style Guide](./Style-Guide)
 
 ## Tactics and tricks
 * `exact, apply, refine, use`
