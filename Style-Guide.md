@@ -1,0 +1,23 @@
+* avoid inductive types
+* use notation wherever possible (and feasible), ...
+* Make sure that all variables (from induction and intros) are introduced by name
+* Naming of files, variables, (definitions, for example: "x_to_y" or "y_from_x"?)
+* Opacity
+
+## Add comments to your code
+Keep the following guideline in mind: The top part is what you expect everybody to read. Comments in the middle are harder to find, so you should expect people to read them unless if they go very deeply into the file. Use some inline comments to explain interesting or hard parts of a proof. Regarding the header, it should tell a user what they can find inside the file. Here is a template:
+```
+(**************************************************************************************************
+
+ Title of one line
+
+ Then a (scarcely optional) more lengthy description of what a user should expect in this file,
+ useful information about the formalisation and/or references to related research papers.
+
+ Contents
+ 1. Then a table of contents [the_toc]
+ 2. Explaining the layout of the file [layout]
+ 3. With the names of the main theorems in brackets [main_theorems]
+
+ **************************************************************************************************)
+```
