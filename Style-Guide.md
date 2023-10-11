@@ -3,6 +3,7 @@
 * Make sure that all variables (from induction and intros) are introduced by name
 * Naming of files, variables, (definitions, for example: "x_to_y" or "y_from_x"?)
 * Opacity
+
 (see also [UniMath/README.md](https://github.com/UniMath/UniMath/blob/master/UniMath/README.md))
 
 ## Add comments to your code
