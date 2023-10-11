@@ -12,7 +12,7 @@ Keep the following guideline in mind: The top part is what you expect everybody 
 
   Title of one line
 
-  Then a (scarcely optional) more lengthy description of what a user should expect in this file,
+  Then a (usually nonoptional) description of what a user should expect in this file,
   useful information about the formalisation and/or references to related research papers.
 
   Contents
