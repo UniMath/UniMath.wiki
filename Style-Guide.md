@@ -10,15 +10,15 @@ Keep the following guideline in mind: The top part is what you expect everybody 
 ```
 (**************************************************************************************************
 
- Title of one line
+  Title of one line
 
- Then a (scarcely optional) more lengthy description of what a user should expect in this file,
- useful information about the formalisation and/or references to related research papers.
+  Then a (scarcely optional) more lengthy description of what a user should expect in this file,
+  useful information about the formalisation and/or references to related research papers.
 
- Contents
- 1. Then a table of contents [the_toc]
- 2. Explaining the layout of the file [layout]
- 3. With the names of the main theorems in brackets [main_theorems]
+  Contents
+  1. Then a table of contents [the_toc]
+  2. Explaining the layout of the file [layout]
+  3. With the names of the main theorems in brackets [main_theorems]
 
  **************************************************************************************************)
 ```
