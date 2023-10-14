@@ -1,5 +1,6 @@
 * [Style Guide](./Style-Guide)
 * [The standard API for a type](./The-standard-API-for-a-type)
+* [On Opaqueness](./On-opaqueness)
 * [Tactics and tricks](./Tactics-and-tricks)
 
 ## Tutorials on the following topics
