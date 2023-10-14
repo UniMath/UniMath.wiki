@@ -77,7 +77,7 @@ Defined.
 ```
 
 ### Commands
-The command `Locate x` will show in which package the definition for `x` can be found.
+The command `Locate x` will show in which package the definition for `x` can be found. Often, the definition of an object or function (for example `transportf`, `isaset`) is followed by lemmas that prove properties about it.
 
 The command `Search (pattern)` will show all definitions that contain `pattern` (very useful if you are looking for the name of that one lemma). For example
 ```coq
