@@ -1,15 +1,6 @@
 * [Style Guide](./Style-Guide)
 * [The standard API for a type](./The-standard-API-for-a-type)
-
-## Tactics and tricks
-* `exact, apply, refine, use`
-* `now, abstract`
-* `pose, assert`
-* `do n` (and `repeat`, of which the use is discouraged)
-* (`intro` and `intros`).
-* `Locate, Search`
-* `Time`
-* `Unset Printing Notations`, `Set Printing Coercions`, `Set Printing Implicit`.
+* [Tactics and tricks](./Tactics-and-tricks)
 
 ## Tutorials on the following topics
 (We can probably borrow some material from the cortona course)
