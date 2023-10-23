@@ -2,7 +2,7 @@ So suppose you want to create a type `foo`. Then you probably will need a constr
 
 ```coq
 (* The data of a foo is a bar, together with some additional information. *)
-Definition foo_data = sum (b: bar) (x: datum1 b), datum2 b x.
+Definition foo_data : UU := ∑ (b: bar) (x: datum1 b), datum2 b x.
 
 Definition make_foo_data
   (b : bar)
@@ -27,8 +27,8 @@ Definition make_is_foo
   : is_foo f
   := H1 ,, H2.
   
-Definition foo :=
-  sum (f : foo_data), is_foo f.
+Definition foo : UU :=
+  ∑ (f : foo_data), is_foo f.
 
 Definition make_foo
   (f : foo_data)
@@ -36,12 +36,12 @@ Definition make_foo
   : foo
   := f ,, H.
 
-Definition foo_to_foo_data (f : foo) : foo_data := pr1 f.
+Coercion foo_to_foo_data (f : foo) : foo_data := pr1 f.
 
 Definition foo_has_property1 (f : foo) : property1 f := pr12 f.
 Definition foo_has_property2 (f : foo) : property2 f := pr22 f.
 
-Lemma isaprop_is_foo (f : foo) (* or is_foo_isaprop? *)
+Lemma isaprop_is_foo (f : foo_data) (* or is_foo_isaprop? *)
   : isaprop (is_foo f).
 Proof.
   apply isapropdirprod.
