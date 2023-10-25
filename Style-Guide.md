@@ -1,7 +1,8 @@
-* avoid inductive types
-* use notation wherever possible (and feasible), ...
+* Avoid inductive types
+* Use notation wherever possible (and feasible), ...
 * Make sure that all variables (from induction and intros) are introduced by name
 * [Make everything opaque that should be opaque](./On-opaqueness)
+* Split long definitions into smaller parts. This makes unification faster and allows you to more easily make the right parts opaque.
 
 (see also [UniMath/README.md](https://github.com/UniMath/UniMath/blob/master/UniMath/README.md))
 
