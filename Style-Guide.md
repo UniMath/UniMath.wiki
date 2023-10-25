@@ -1,11 +1,16 @@
 * avoid inductive types
 * use notation wherever possible (and feasible), ...
 * Make sure that all variables (from induction and intros) are introduced by name
-* Naming of files, variables, (definitions, for example: "x_to_y" or "y_from_x"?)
-* Opacity
-
+* [Make everything opaque that should be opaque](./On-opaqueness)
 
 (see also [UniMath/README.md](https://github.com/UniMath/UniMath/blob/master/UniMath/README.md))
+
+## Naming
+Here is a couple of guidelines for naming different things:
+* Names of files, directories and sections should be `CamelCase`.
+* Names of definitions and lemmas should be `snake_case`.
+* When a file defines a type of object, together with some properties, its name should be plural: `Categories`, `Monoids`, `Limits`. When a file constructs one such thing, it can be singular: `ArrowCategory`.
+* Naming (definitions, for example: "x_to_y" or "y_from_x"?)
 
 ## Add comments to your code
 Keep the following guideline in mind: The top part is what you expect everybody to read. Comments in the middle are harder to find, so you should expect people to read them unless if they go very deeply into the file. Use some inline comments to explain interesting or hard parts of a proof. Regarding the header, it should tell a user what they can find inside the file. Here is a template:
