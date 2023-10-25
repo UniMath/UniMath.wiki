@@ -1,8 +1,9 @@
 * Avoid inductive types
-* Use notation wherever possible (and feasible), ...
+* Use notation wherever possible (and feasible)
 * Make sure that all variables (from induction and intros) are introduced by name
 * [Make everything opaque that should be opaque](./On-opaqueness)
-* Split long definitions into smaller parts. This makes unification faster and allows you to more easily make the right parts opaque.
+* Split long definitions into smaller parts. This makes unification faster, allows you to more easily make the right parts opaque and is more readable.
+* Structure your proof with [bullets](https://coq.inria.fr/refman/proofs/writing-proofs/proof-mode.html#bullets). An occasional proof part with curly braces is okay, but preferably use bullets. The first three levels are `-`, `+` and `*`. If you need more levels, start with `--` (or maybe `**`), but at that point you should probably start splitting up your proof.
 
 (see also [UniMath/README.md](https://github.com/UniMath/UniMath/blob/master/UniMath/README.md))
 
