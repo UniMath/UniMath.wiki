@@ -1,3 +1,4 @@
+* [About UniMath](./About-UniMath)
 * [Style Guide](./Style-Guide)
 * [The standard API for a type](./The-standard-API-for-a-type)
 * [On Opaqueness](./On-opaqueness)
