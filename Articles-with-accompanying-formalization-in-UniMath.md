@@ -24,7 +24,7 @@ A paper can belong to more than one category, e.g. if it is mainly in cat. **L**
 1. de Boer, Menno. "A Proof and Formalization of the Initiality Conjecture of Dependent Type Theory". Master thesis, http://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Asu%3Adiva-181640
 1. Borthelle, P., Hirschowitz, T., and Lafont, A., 2020. A Cellular Howe Theorem. LICS 2020: 273-286, https://doi.org/10.1145/3373718.3394738
 1. **[G]** Daniel R. Grayson, 2018. An introduction to univalent foundations for mathematicians. Bulletin of the American Mathematical Society 55 (2018), pp.427-450. https://dx.doi.org/10.1090/bull/1616, [preprint](https://arxiv.org/abs/1711.01477)
-1. **[L]** Ralph Matthes, Kobe Wullaert, and Benedikt Ahrens. "Substitution for Non-Wellfounded Syntax with Binders", 2023. Preprint only: https://doi.org/10.48550/arXiv.2308.05485.
+1. **[L]** Ralph Matthes, Kobe Wullaert, and Benedikt Ahrens. "Substitution for Non-Wellfounded Syntax with Binders Through Monoidal Categories", 2023. Preprint only: https://doi.org/10.48550/arXiv.2308.05485. To appear in proceedings of FSCD'24 (LIPIcs).
 1. **[L]** Pelayo, Á., Voevodsky, V., and Warren, M. A., 2015. A univalent formalization of the p-adic numbers. Math. Structures Comput. Sci., 25(5):1147-1171, https://dx.doi.org/10.1017/S0960129514000541, [pdf](https://journals.cambridge.org/article_S0960129514000541),
      [preprint](https://arxiv.org/abs/1302.1207)
 1. **[L]** Rech, F., 2018. Constructing Inductive Families in UniMath. http://www.ps.uni-saarland.de/~rech/ril/slides.pdf
