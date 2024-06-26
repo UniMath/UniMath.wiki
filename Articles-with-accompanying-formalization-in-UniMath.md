@@ -35,3 +35,5 @@ A paper can belong to more than one category, e.g. if it is mainly in cat. **L**
 1. van der Weide, Niels, "The Formal Theory of Monads, Univalently". FSCD (2023).
 1. **[L]** Kobe Wullaert, Ralph Matthes, and Benedikt Ahrens. "Univalent Monoidal Categories". In post-proceedings of TYPES 2022, LIPIcs vol. 269, 2023. https://dx.doi.org/10.4230/LIPIcs.TYPES.2022.15.
 1. **[L]** Benedikt Ahrens, Ralph Matthes, Niels van der Weide, and Kobe Wullaert. "Displayed Monoidal Categories for the Semantics of Linear Logic". In Proceedings of the 13th ACM SIGPLAN International Conference on Certified Programs and Proofs, CPP 2024 (2024): 260-273. https://doi.org/10.1145/3636501.3636956
+1. **[L]** van der Weide, Niels, "Univalent Enriched Categories and the Enriched Rezk Completion", FSCD 2024.
+1. **[L]**, Hilhorst, Dennis , and Paige North, "Formalizing the algebraic small object argument in UniMath", ITP 2024.
