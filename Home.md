@@ -12,6 +12,7 @@ Welcome to the UniMath wiki!
 [Resources for new users](./Resources-for-new-users)
 
 ## Software
+* [Scripts and snippets](./Scripts-and-snippets)
 * [CoqIDE](./CoqIDE)
 * [Emacs tags](./Emacs-tags)
 * [Git configuration and usage](./Git-configuration-and-usage)
